@@ -1,0 +1,16 @@
+# entornos y caches (pesados, reproducibles via environment.yml)
+envs/
+.pipcache/
+.tmp/
+__pycache__/
+*.pyc
+
+# datos (reproducibles con los scripts de src/download_*.py)
+data/
+
+# resultados de experimentos (HTML pesados; el README resume los hallazgos)
+experiments/
+
+# modelos entrenados
+models/
+notebooks/.ipynb_checkpoints/
